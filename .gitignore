@@ -1,1 +1,14 @@
-".vs/" 
+
+
+# Bỏ qua thư mục tạm của Visual Studio
+.vs/
+
+# Bỏ qua thư mục build
+bin/
+obj/
+
+# Bỏ qua file người dùng
+*.user
+*.suo
+*.userosscache
+*.sln.docstates

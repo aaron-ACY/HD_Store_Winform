@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="HDStoreDataView" targetNamespace="http://tempuri.org/HDStoreDataView.xsd" xmlns:mstns="http://tempuri.org/HDStoreDataView.xsd" xmlns="http://tempuri.org/HDStoreDataView.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="HDStoreConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="HDStoreConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.shoplo.Properties.Settings.GlobalReference.Default.HDStoreConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_CustomerOrderDetailsTableAdapter" GeneratorDataComponentClassName="vw_CustomerOrderDetailsTableAdapter" Name="vw_CustomerOrderDetails" UserDataComponentName="vw_CustomerOrderDetailsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="HDStoreConnectionString (Settings)" DbObjectName="HDStore.dbo.vw_CustomerOrderDetails" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT CustomerName, PhoneNumber, Address, OrderID, OrderDate, EmployeeName, ProductName, SellingPrice, QuantitySold, UnitPrice FROM dbo.vw_CustomerOrderDetails</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="CustomerName" DataSetColumn="CustomerName" />
+              <Mapping SourceColumn="PhoneNumber" DataSetColumn="PhoneNumber" />
+              <Mapping SourceColumn="Address" DataSetColumn="Address" />
+              <Mapping SourceColumn="OrderID" DataSetColumn="OrderID" />
+              <Mapping SourceColumn="OrderDate" DataSetColumn="OrderDate" />
+              <Mapping SourceColumn="EmployeeName" DataSetColumn="EmployeeName" />
+              <Mapping SourceColumn="ProductName" DataSetColumn="ProductName" />
+              <Mapping SourceColumn="SellingPrice" DataSetColumn="SellingPrice" />
+              <Mapping SourceColumn="QuantitySold" DataSetColumn="QuantitySold" />
+              <Mapping SourceColumn="UnitPrice" DataSetColumn="UnitPrice" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_EmployeeInformationTableAdapter" GeneratorDataComponentClassName="vw_EmployeeInformationTableAdapter" Name="vw_EmployeeInformation" UserDataComponentName="vw_EmployeeInformationTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="HDStoreConnectionString (Settings)" DbObjectName="HDStore.dbo.vw_EmployeeInformation" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT EmployeeID, EmployeeName, Position, Role, Username FROM dbo.vw_EmployeeInformation</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="EmployeeID" DataSetColumn="EmployeeID" />
+              <Mapping SourceColumn="EmployeeName" DataSetColumn="EmployeeName" />
+              <Mapping SourceColumn="Position" DataSetColumn="Position" />
+              <Mapping SourceColumn="Role" DataSetColumn="Role" />
+              <Mapping SourceColumn="Username" DataSetColumn="Username" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_ProductInventoryDisplayTableAdapter" GeneratorDataComponentClassName="vw_ProductInventoryDisplayTableAdapter" Name="vw_ProductInventoryDisplay" UserDataComponentName="vw_ProductInventoryDisplayTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="HDStoreConnectionString (Settings)" DbObjectName="HDStore.dbo.vw_ProductInventoryDisplay" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT ProductCode, ProductName, CostPrice, SellingPrice, InventoryQuantity, ImageData, ImportDate, QuantityImported FROM dbo.vw_ProductInventoryDisplay</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="ProductCode" DataSetColumn="ProductCode" />
+              <Mapping SourceColumn="ProductName" DataSetColumn="ProductName" />
+              <Mapping SourceColumn="CostPrice" DataSetColumn="CostPrice" />
+              <Mapping SourceColumn="SellingPrice" DataSetColumn="SellingPrice" />
+              <Mapping SourceColumn="InventoryQuantity" DataSetColumn="InventoryQuantity" />
+              <Mapping SourceColumn="ImageData" DataSetColumn="ImageData" />
+              <Mapping SourceColumn="ImportDate" DataSetColumn="ImportDate" />
+              <Mapping SourceColumn="QuantityImported" DataSetColumn="QuantityImported" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="HDStoreDataView" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="HDStoreDataView" msprop:Generator_DataSetName="HDStoreDataView">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="vw_CustomerOrderDetails" msprop:Generator_RowEvHandlerName="vw_CustomerOrderDetailsRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_CustomerOrderDetailsRowDeleted" msprop:Generator_RowDeletingName="vw_CustomerOrderDetailsRowDeleting" msprop:Generator_RowEvArgName="vw_CustomerOrderDetailsRowChangeEvent" msprop:Generator_TablePropName="vw_CustomerOrderDetails" msprop:Generator_RowChangedName="vw_CustomerOrderDetailsRowChanged" msprop:Generator_RowChangingName="vw_CustomerOrderDetailsRowChanging" msprop:Generator_TableClassName="vw_CustomerOrderDetailsDataTable" msprop:Generator_RowClassName="vw_CustomerOrderDetailsRow" msprop:Generator_TableVarName="tablevw_CustomerOrderDetails" msprop:Generator_UserTableName="vw_CustomerOrderDetails">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CustomerName" msprop:Generator_ColumnPropNameInRow="CustomerName" msprop:Generator_ColumnPropNameInTable="CustomerNameColumn" msprop:Generator_ColumnVarNameInTable="columnCustomerName" msprop:Generator_UserColumnName="CustomerName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PhoneNumber" msprop:Generator_ColumnPropNameInRow="PhoneNumber" msprop:Generator_ColumnPropNameInTable="PhoneNumberColumn" msprop:Generator_ColumnVarNameInTable="columnPhoneNumber" msprop:Generator_UserColumnName="PhoneNumber" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Address" msprop:Generator_ColumnPropNameInRow="Address" msprop:Generator_ColumnPropNameInTable="AddressColumn" msprop:Generator_ColumnVarNameInTable="columnAddress" msprop:Generator_UserColumnName="Address" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderID" msprop:Generator_ColumnPropNameInRow="OrderID" msprop:Generator_ColumnPropNameInTable="OrderIDColumn" msprop:Generator_ColumnVarNameInTable="columnOrderID" msprop:Generator_UserColumnName="OrderID" type="xs:int" />
+              <xs:element name="OrderDate" msprop:Generator_ColumnPropNameInRow="OrderDate" msprop:Generator_ColumnPropNameInTable="OrderDateColumn" msprop:Generator_ColumnVarNameInTable="columnOrderDate" msprop:Generator_UserColumnName="OrderDate" type="xs:dateTime" />
+              <xs:element name="EmployeeName" msprop:Generator_ColumnPropNameInRow="EmployeeName" msprop:Generator_ColumnPropNameInTable="EmployeeNameColumn" msprop:Generator_ColumnVarNameInTable="columnEmployeeName" msprop:Generator_UserColumnName="EmployeeName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductName" msprop:Generator_ColumnPropNameInRow="ProductName" msprop:Generator_ColumnPropNameInTable="ProductNameColumn" msprop:Generator_ColumnVarNameInTable="columnProductName" msprop:Generator_UserColumnName="ProductName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SellingPrice" msprop:Generator_ColumnPropNameInRow="SellingPrice" msprop:Generator_ColumnPropNameInTable="SellingPriceColumn" msprop:Generator_ColumnVarNameInTable="columnSellingPrice" msprop:Generator_UserColumnName="SellingPrice" type="xs:decimal" />
+              <xs:element name="QuantitySold" msprop:Generator_ColumnPropNameInRow="QuantitySold" msprop:Generator_ColumnPropNameInTable="QuantitySoldColumn" msprop:Generator_ColumnVarNameInTable="columnQuantitySold" msprop:Generator_UserColumnName="QuantitySold" type="xs:int" />
+              <xs:element name="UnitPrice" msprop:Generator_ColumnPropNameInRow="UnitPrice" msprop:Generator_ColumnPropNameInTable="UnitPriceColumn" msprop:Generator_ColumnVarNameInTable="columnUnitPrice" msprop:Generator_UserColumnName="UnitPrice" type="xs:decimal" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_EmployeeInformation" msprop:Generator_RowEvHandlerName="vw_EmployeeInformationRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_EmployeeInformationRowDeleted" msprop:Generator_RowDeletingName="vw_EmployeeInformationRowDeleting" msprop:Generator_RowEvArgName="vw_EmployeeInformationRowChangeEvent" msprop:Generator_TablePropName="vw_EmployeeInformation" msprop:Generator_RowChangedName="vw_EmployeeInformationRowChanged" msprop:Generator_RowChangingName="vw_EmployeeInformationRowChanging" msprop:Generator_TableClassName="vw_EmployeeInformationDataTable" msprop:Generator_RowClassName="vw_EmployeeInformationRow" msprop:Generator_TableVarName="tablevw_EmployeeInformation" msprop:Generator_UserTableName="vw_EmployeeInformation">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EmployeeID" msprop:Generator_ColumnPropNameInRow="EmployeeID" msprop:Generator_ColumnPropNameInTable="EmployeeIDColumn" msprop:Generator_ColumnVarNameInTable="columnEmployeeID" msprop:Generator_UserColumnName="EmployeeID">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="EmployeeName" msprop:Generator_ColumnPropNameInRow="EmployeeName" msprop:Generator_ColumnPropNameInTable="EmployeeNameColumn" msprop:Generator_ColumnVarNameInTable="columnEmployeeName" msprop:Generator_UserColumnName="EmployeeName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Position" msprop:Generator_ColumnPropNameInRow="Position" msprop:Generator_ColumnPropNameInTable="PositionColumn" msprop:Generator_ColumnVarNameInTable="columnPosition" msprop:Generator_UserColumnName="Position">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Role" msprop:Generator_ColumnPropNameInRow="Role" msprop:Generator_ColumnPropNameInTable="RoleColumn" msprop:Generator_ColumnVarNameInTable="columnRole" msprop:Generator_UserColumnName="Role">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Username" msprop:Generator_ColumnPropNameInRow="Username" msprop:Generator_ColumnPropNameInTable="UsernameColumn" msprop:Generator_ColumnVarNameInTable="columnUsername" msprop:Generator_UserColumnName="Username" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_ProductInventoryDisplay" msprop:Generator_RowEvHandlerName="vw_ProductInventoryDisplayRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_ProductInventoryDisplayRowDeleted" msprop:Generator_RowDeletingName="vw_ProductInventoryDisplayRowDeleting" msprop:Generator_RowEvArgName="vw_ProductInventoryDisplayRowChangeEvent" msprop:Generator_TablePropName="vw_ProductInventoryDisplay" msprop:Generator_RowChangedName="vw_ProductInventoryDisplayRowChanged" msprop:Generator_RowChangingName="vw_ProductInventoryDisplayRowChanging" msprop:Generator_TableClassName="vw_ProductInventoryDisplayDataTable" msprop:Generator_RowClassName="vw_ProductInventoryDisplayRow" msprop:Generator_TableVarName="tablevw_ProductInventoryDisplay" msprop:Generator_UserTableName="vw_ProductInventoryDisplay">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ProductCode" msprop:Generator_ColumnPropNameInRow="ProductCode" msprop:Generator_ColumnPropNameInTable="ProductCodeColumn" msprop:Generator_ColumnVarNameInTable="columnProductCode" msprop:Generator_UserColumnName="ProductCode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductName" msprop:Generator_ColumnPropNameInRow="ProductName" msprop:Generator_ColumnPropNameInTable="ProductNameColumn" msprop:Generator_ColumnVarNameInTable="columnProductName" msprop:Generator_UserColumnName="ProductName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CostPrice" msprop:Generator_ColumnPropNameInRow="CostPrice" msprop:Generator_ColumnPropNameInTable="CostPriceColumn" msprop:Generator_ColumnVarNameInTable="columnCostPrice" msprop:Generator_UserColumnName="CostPrice" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SellingPrice" msprop:Generator_ColumnPropNameInRow="SellingPrice" msprop:Generator_ColumnPropNameInTable="SellingPriceColumn" msprop:Generator_ColumnVarNameInTable="columnSellingPrice" msprop:Generator_UserColumnName="SellingPrice" type="xs:decimal" />
+              <xs:element name="InventoryQuantity" msprop:Generator_ColumnPropNameInRow="InventoryQuantity" msprop:Generator_ColumnPropNameInTable="InventoryQuantityColumn" msprop:Generator_ColumnVarNameInTable="columnInventoryQuantity" msprop:Generator_UserColumnName="InventoryQuantity" type="xs:int" />
+              <xs:element name="ImageData" msprop:Generator_ColumnPropNameInRow="ImageData" msprop:Generator_ColumnPropNameInTable="ImageDataColumn" msprop:Generator_ColumnVarNameInTable="columnImageData" msprop:Generator_UserColumnName="ImageData" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="ImportDate" msprop:Generator_ColumnPropNameInRow="ImportDate" msprop:Generator_ColumnPropNameInTable="ImportDateColumn" msprop:Generator_ColumnVarNameInTable="columnImportDate" msprop:Generator_UserColumnName="ImportDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="QuantityImported" msprop:Generator_ColumnPropNameInRow="QuantityImported" msprop:Generator_ColumnPropNameInTable="QuantityImportedColumn" msprop:Generator_ColumnVarNameInTable="columnQuantityImported" msprop:Generator_UserColumnName="QuantityImported" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_CustomerOrderDetails" />
+      <xs:field xpath="mstns:OrderID" />
+    </xs:unique>
+    <xs:unique name="vw_EmployeeInformation_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_EmployeeInformation" />
+      <xs:field xpath="mstns:EmployeeID" />
+    </xs:unique>
+    <xs:unique name="vw_ProductInventoryDisplay_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_ProductInventoryDisplay" />
+      <xs:field xpath="mstns:ProductCode" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
