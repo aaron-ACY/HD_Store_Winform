@@ -40,31 +40,61 @@ namespace shoplo
 
         private bool validate_inputs(bool includeImage = true)
         {
-            if (string.IsNullOrWhiteSpace(txt_cost_price.Text))
+            //if (string.IsNullOrWhiteSpace(txt_cost_price.Text))
+            //{
+            //    MessageBox.Show("Enter a valid price", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //    return false;
+            //}
+            //if (string.IsNullOrWhiteSpace(txt_product_name.Text))
+            //{
+            //    MessageBox.Show("Product name is required.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //    return false;
+            //}
+            //if (!decimal.TryParse(txt_sell_price.Text, out decimal price))
+            //{
+            //    MessageBox.Show("Enter a valid price.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //    return false;
+            //}
+            //if (!int.TryParse(txt_import_qty.Text, out int quantity))
+            //{
+            //    MessageBox.Show("Enter a valid quantity.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //    return false;
+            //}
+            //if (includeImage && pic_product_img.Image == null)
+            //{
+            //    MessageBox.Show("Product image is required.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //    return false;
+            //}
+            //return true;
+            if (string.IsNullOrWhiteSpace(txt_product_name.Text) ||
+        string.IsNullOrWhiteSpace(txt_cost_price.Text) ||
+        string.IsNullOrWhiteSpace(txt_sell_price.Text) ||
+        string.IsNullOrWhiteSpace(txt_import_qty.Text) ||
+        pic_product_img.Image == null)
             {
-                MessageBox.Show("Enter a valid price", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please fill in all fields and select an image.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
-            if (string.IsNullOrWhiteSpace(txt_product_name.Text))
+
+            // Validate numeric values
+            if (!decimal.TryParse(txt_cost_price.Text, out decimal costPrice) || costPrice <= 0)
             {
-                MessageBox.Show("Product name is required.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Cost price must be a number greater than 0.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
-            if (!decimal.TryParse(txt_sell_price.Text, out decimal price))
+
+            if (!decimal.TryParse(txt_sell_price.Text, out decimal sellPrice) || sellPrice <= 0)
             {
-                MessageBox.Show("Enter a valid price.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Sell price must be a number greater than 0.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
-            if (!int.TryParse(txt_import_qty.Text, out int quantity))
+
+            if (!int.TryParse(txt_import_qty.Text, out int importQty) || importQty <= 0)
             {
-                MessageBox.Show("Enter a valid quantity.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Quantity must be a number greater than 0.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
-            if (includeImage && pic_product_img.Image == null)
-            {
-                MessageBox.Show("Product image is required.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return false;
-            }
+
             return true;
         }
 

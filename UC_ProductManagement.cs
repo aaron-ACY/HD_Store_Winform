@@ -30,7 +30,7 @@ namespace shoplo
             load_DGV();
         }
 
-        private void load_DGV() // Hàm tải dữ liệu vào DataGridView
+        private void load_DGV() 
         {
             SqlCommand cmd = new SqlCommand("SELECT * FROM vw_ProductInformations", connection);
             SqlDataAdapter ad = new SqlDataAdapter(cmd);
@@ -156,7 +156,7 @@ namespace shoplo
             btn_clear.Show();
         }
 
-        private void btn_delete_product_Click(object sender, EventArgs e) // Sự kiện click nút xóa sản phẩm
+        private void btn_delete_product_Click(object sender, EventArgs e) 
         {
             if (product_data.SelectedRows.Count <= 0)
             {
@@ -278,7 +278,6 @@ namespace shoplo
                 RefreshData();
             }
         }
-
 
         private void cbb_filter_product_SelectedIndexChanged(object sender, EventArgs e)
         {

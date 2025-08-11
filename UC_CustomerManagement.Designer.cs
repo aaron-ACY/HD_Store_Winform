@@ -80,6 +80,8 @@
             // customer_data
             // 
             this.customer_data.AllowUserToAddRows = false;
+            this.customer_data.AllowUserToResizeColumns = false;
+            this.customer_data.AllowUserToResizeRows = false;
             this.customer_data.AutoGenerateColumns = false;
             this.customer_data.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.customer_data.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;

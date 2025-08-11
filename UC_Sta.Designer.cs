@@ -49,11 +49,12 @@
             this.label = new System.Windows.Forms.Label();
             this.dgvImport = new System.Windows.Forms.DataGridView();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.dateFrom = new System.Windows.Forms.DateTimePicker();
+            this.dateTo = new System.Windows.Forms.DateTimePicker();
             this.btnRe = new System.Windows.Forms.Button();
             this.btnRevenue = new System.Windows.Forms.Button();
             this.chartRevenue = new System.Windows.Forms.DataVisualization.Charting.Chart();
-            this.dateTo = new System.Windows.Forms.DateTimePicker();
-            this.dateFrom = new System.Windows.Forms.DateTimePicker();
             this.dgvRevenue = new System.Windows.Forms.DataGridView();
             this.tabPage3 = new System.Windows.Forms.TabPage();
             this.label2 = new System.Windows.Forms.Label();
@@ -68,12 +69,12 @@
             this.rdoByProduct = new System.Windows.Forms.RadioButton();
             this.btnShowProfit = new System.Windows.Forms.Button();
             this.dgvProfitByProduct = new System.Windows.Forms.DataGridView();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.chartImport)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvImport)).BeginInit();
             this.tabPage2.SuspendLayout();
+            this.groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.chartRevenue)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRevenue)).BeginInit();
             this.tabPage3.SuspendLayout();
@@ -82,7 +83,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.chartProfitByProduct)).BeginInit();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProfitByProduct)).BeginInit();
-            this.groupBox2.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabControl1
@@ -128,7 +128,7 @@
             this.chartImport.ChartAreas.Add(chartArea1);
             legend1.Name = "Legend1";
             this.chartImport.Legends.Add(legend1);
-            this.chartImport.Location = new System.Drawing.Point(887, 108);
+            this.chartImport.Location = new System.Drawing.Point(839, 108);
             this.chartImport.Name = "chartImport";
             series1.ChartArea = "ChartArea1";
             series1.Legend = "Legend1";
@@ -138,7 +138,7 @@
             series2.Name = "Series2";
             this.chartImport.Series.Add(series1);
             this.chartImport.Series.Add(series2);
-            this.chartImport.Size = new System.Drawing.Size(300, 300);
+            this.chartImport.Size = new System.Drawing.Size(348, 333);
             this.chartImport.TabIndex = 9;
             this.chartImport.Text = "chart1";
             // 
@@ -189,6 +189,31 @@
             this.tabPage2.Text = "Revenue";
             this.tabPage2.UseVisualStyleBackColor = true;
             // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.dateFrom);
+            this.groupBox2.Controls.Add(this.dateTo);
+            this.groupBox2.Location = new System.Drawing.Point(51, 36);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(430, 146);
+            this.groupBox2.TabIndex = 12;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Set time";
+            // 
+            // dateFrom
+            // 
+            this.dateFrom.Location = new System.Drawing.Point(51, 30);
+            this.dateFrom.Name = "dateFrom";
+            this.dateFrom.Size = new System.Drawing.Size(291, 22);
+            this.dateFrom.TabIndex = 7;
+            // 
+            // dateTo
+            // 
+            this.dateTo.Location = new System.Drawing.Point(51, 99);
+            this.dateTo.Name = "dateTo";
+            this.dateTo.Size = new System.Drawing.Size(291, 22);
+            this.dateTo.TabIndex = 8;
+            // 
             // btnRe
             // 
             this.btnRe.Location = new System.Drawing.Point(247, 564);
@@ -225,20 +250,6 @@
             this.chartRevenue.Size = new System.Drawing.Size(433, 473);
             this.chartRevenue.TabIndex = 9;
             this.chartRevenue.Text = "chart2";
-            // 
-            // dateTo
-            // 
-            this.dateTo.Location = new System.Drawing.Point(51, 99);
-            this.dateTo.Name = "dateTo";
-            this.dateTo.Size = new System.Drawing.Size(291, 22);
-            this.dateTo.TabIndex = 8;
-            // 
-            // dateFrom
-            // 
-            this.dateFrom.Location = new System.Drawing.Point(51, 30);
-            this.dateFrom.Name = "dateFrom";
-            this.dateFrom.Size = new System.Drawing.Size(291, 22);
-            this.dateFrom.TabIndex = 7;
             // 
             // dgvRevenue
             // 
@@ -308,6 +319,7 @@
             this.dgvProfitByEmployee.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvProfitByEmployee.Location = new System.Drawing.Point(6, 559);
             this.dgvProfitByEmployee.Name = "dgvProfitByEmployee";
+            this.dgvProfitByEmployee.RowHeadersVisible = false;
             this.dgvProfitByEmployee.RowHeadersWidth = 51;
             this.dgvProfitByEmployee.RowTemplate.Height = 24;
             this.dgvProfitByEmployee.Size = new System.Drawing.Size(1195, 144);
@@ -408,21 +420,11 @@
             this.dgvProfitByProduct.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvProfitByProduct.Location = new System.Drawing.Point(6, 333);
             this.dgvProfitByProduct.Name = "dgvProfitByProduct";
+            this.dgvProfitByProduct.RowHeadersVisible = false;
             this.dgvProfitByProduct.RowHeadersWidth = 51;
             this.dgvProfitByProduct.RowTemplate.Height = 24;
             this.dgvProfitByProduct.Size = new System.Drawing.Size(1198, 169);
             this.dgvProfitByProduct.TabIndex = 7;
-            // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.dateFrom);
-            this.groupBox2.Controls.Add(this.dateTo);
-            this.groupBox2.Location = new System.Drawing.Point(51, 36);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(430, 146);
-            this.groupBox2.TabIndex = 12;
-            this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Set time";
             // 
             // UC_Sta
             // 
@@ -437,6 +439,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.chartImport)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvImport)).EndInit();
             this.tabPage2.ResumeLayout(false);
+            this.groupBox2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.chartRevenue)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRevenue)).EndInit();
             this.tabPage3.ResumeLayout(false);
@@ -447,7 +450,6 @@
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProfitByProduct)).EndInit();
-            this.groupBox2.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }

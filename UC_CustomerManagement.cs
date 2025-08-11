@@ -54,6 +54,23 @@ namespace shoplo
             btn_cancel.Hide();
         }
 
+        private bool IsValidPhoneNumber(string phone)
+        {
+            return System.Text.RegularExpressions.Regex.IsMatch(phone, @"^0\d{9}$");
+        }
+
+        private bool IsValidName(string name)
+        {
+            return System.Text.RegularExpressions.Regex.IsMatch(name, @"^[a-zA-ZÀ-ỹ\s]+$");
+        }
+
+        private bool IsValidAddress(string address)
+        {
+            // Không được chỉ chứa số
+            return System.Text.RegularExpressions.Regex.IsMatch(address, @"^(?!\d+$).+");
+        }
+
+
         private void customer_data_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             if (customer_data.CurrentRow != null)
@@ -146,11 +163,39 @@ namespace shoplo
 
         private void btn_save_changes_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(txt_customer_name.Text) || string.IsNullOrWhiteSpace(txt_customer_phone.Text) || string.IsNullOrWhiteSpace(txt_customer_address.Text))
+            //if (string.IsNullOrWhiteSpace(txt_customer_name.Text) || string.IsNullOrWhiteSpace(txt_customer_phone.Text) || string.IsNullOrWhiteSpace(txt_customer_address.Text))
+            //{
+            //    MessageBox.Show("Please fill in all fields before saving changes.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //    return;
+            //}
+            string name = txt_customer_name.Text.Trim();
+            string phone = txt_customer_phone.Text.Trim();
+            string address = txt_customer_address.Text.Trim();
+
+            if (string.IsNullOrWhiteSpace(name) || string.IsNullOrWhiteSpace(phone) || string.IsNullOrWhiteSpace(address))
             {
                 MessageBox.Show("Please fill in all fields before saving changes.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
+
+            if (!IsValidPhoneNumber(phone))
+            {
+                MessageBox.Show("Phone number must be 10 digits and start with 0.", "Invalid Phone", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (!IsValidName(name))
+            {
+                MessageBox.Show("Name must not contain special characters.", "Invalid Name", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (!IsValidAddress(address))
+            {
+                MessageBox.Show("Address must not contain only numbers.", "Invalid Address", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
             try
             {
                 using (SqlCommand cmd = new SqlCommand("UPDATE Customers SET CustomerName = @NewCustomerName, PhoneNumber = @PhoneNumber, Address = @Address WHERE CustomerName = @OldCustomerName", connection))
@@ -180,7 +225,6 @@ namespace shoplo
             txt_customer_name.Enabled = false;
             txt_customer_phone.Enabled = false;
             txt_customer_address.Enabled = false;
-
         }
 
         private void btn_edit_customer_Click(object sender, EventArgs e)

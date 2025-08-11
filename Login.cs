@@ -68,18 +68,6 @@ namespace shoplo
                                             check_if_first_login(currentUsername);
 
                                             Form nextForm = null;
-                                            //if (role == "Admin")
-                                            //{
-                                            //    nextForm = new ADForm();
-                                            //}
-                                            //else if (role == "Sales Staff")
-                                            //{
-                                            //    nextForm = new Sale();
-                                            //}
-                                            //else if (role == "Warehouse Staff")
-                                            //{
-                                            //    nextForm = new Warehouse();
-                                            //}
                                             if (role == "Admin")
                                             {
                                                 nextForm = new ADForm(role);

@@ -86,6 +86,7 @@
             this.txt_username.Name = "txt_username";
             this.txt_username.Size = new System.Drawing.Size(252, 30);
             this.txt_username.TabIndex = 3;
+            this.txt_username.Text = "tun123";
             // 
             // txt_password
             // 
@@ -94,6 +95,7 @@
             this.txt_password.Name = "txt_password";
             this.txt_password.Size = new System.Drawing.Size(252, 30);
             this.txt_password.TabIndex = 4;
+            this.txt_password.Text = "Tun@123";
             // 
             // cb_showpass
             // 
